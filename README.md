@@ -144,4 +144,4 @@ This project is [continuously tested on GitHub Actions' macOS infrastructure](ht
 
 ## Author
 
-This project was created by [Simon Phumin Schweikert](https://simonphum.in/) (inspired by [geerlingguy/mac-dev-playbook](https://github.com/geerlingguy/mac-dev-playbook))
+This project was created by [Simon Phumin Schweikert](https://simonphumin.dev/) (inspired by [geerlingguy/mac-dev-playbook](https://github.com/geerlingguy/mac-dev-playbook))
